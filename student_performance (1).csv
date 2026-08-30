@@ -1,0 +1,21 @@
+Student_ID,Gender,Parental_Education,Lunch_Type,Math_Score,Reading_Score,Writing_Score
+1,Male,Bachelor,Standard,53.49006423,58.17182408,75.3127324
+2,Female,High School,Standard,68.75698018,64.24124633,80.20616026
+3,Male,Bachelor,Free/Reduced,58.9936131,66.31488983,67.35190891
+4,Male,nan,Free/Reduced,62.0830625,78.45697781,77.03179608
+5,Male,nan,Free/Reduced,,72.74894632,71.25472423
+6,Female,Bachelor,Free/Reduced,83.52278185,55.89567876,62.19392221
+7,Male,Bachelor,Free/Reduced,64.86502775,72.59267176,71.25256045
+8,Male,Bachelor,Standard,54.42289071,,81.8423291
+9,Male,nan,Free/Reduced,73.22544912,64.584624,67.67756565
+10,Female,nan,Free/Reduced,52.7915635,74.89341031,82.0817929
+11,Male,High School,Standard,67.08863595,78.24799618,44.42229406
+12,Male,High School,Free/Reduced,45.40329876,77.45024095,75.39712254
+13,Male,nan,Standard,51.71813951,63.28625981,68.78342361
+14,Male,Bachelor,Free/Reduced,66.96861236,67.52630099,65.30893385
+15,Female,Bachelor,Standard,72.3846658,72.65010745,68.82584699
+16,Male,High School,Free/Reduced,66.71368281,77.80436102,
+17,Female,nan,Free/Reduced,63.84351718,66.1666061,66.02295301
+18,Female,High School,Standard,61.98896304,68.51472819,71.21401314
+19,Female,High School,Standard,20,61.14932021,81.3010464
+20,Male,Master,Standard,98,60.43034701,63.33556804
